@@ -32,7 +32,7 @@ export function ServicesSection() {
             <span className="text-gradient">Stomatoloji Xidmətlər</span>
           </h2>
           <p className="mt-4 text-white/50 font-light">
-            İsveçrə dəqiqliyi və müasir texnologiya ilə tam stomatoloji qulluq
+            SWISSDENT dəqiqliyi və müasir texnologiya ilə tam stomatoloji qulluq
           </p>
         </motion.div>
 

@@ -9,7 +9,7 @@ const iconMap: Record<string, React.ElementType> = {
   'Xoşbəxt xəstə': Smile,
   'İllik təcrübə': Award,
   'Müasir avadanlıq': Activity,
-  'İsveçrə standartları': Shield,
+  'Standartlar': Shield,
 };
 
 export function WhyChooseUs() {
@@ -30,10 +30,10 @@ export function WhyChooseUs() {
           className="mx-auto max-w-3xl text-center mb-16"
         >
           <span className="mb-4 inline-block rounded-full border border-brand-red/20 bg-brand-red/10 px-4 py-1.5 text-xs font-medium text-brand-red tracking-wider uppercase">
-            Why Choose Us
+            Niyə
           </span>
           <h2 className="text-4xl font-heading font-bold tracking-tight sm:text-5xl text-white">
-            Why{' '}
+            Niyə{' '}
             <span className="text-gradient">SWISSDENT?</span>
           </h2>
         </motion.div>

@@ -11,7 +11,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { cn } from '@/lib/utils';
 
-const fallbackImg = (id: string) => `https://i.pravatar.cc/300?u=${id}`;
+const fallbackImg = () => '/images/doctors/default.svg';
 
 export function RegistrationSection() {
   const { doctors, getAvailableSlots, addAppointment, getDoctorSchedules } = useClinic();
@@ -146,7 +146,7 @@ export function RegistrationSection() {
                   >
                     <div className="flex items-center gap-3 mb-3">
                       <div className="h-12 w-12 shrink-0 rounded-xl overflow-hidden ring-2 ring-brand-red/30">
-                        <img src={doc.photo || fallbackImg(doc.id)} alt={doc.name} className="h-full w-full object-cover" />
+                            <img src={doc.photo || fallbackImg()} alt={doc.name} className="h-full w-full object-cover" />
                       </div>
                       <div className="min-w-0">
                         <p className="font-heading font-semibold text-sm text-white truncate">{doc.name}</p>

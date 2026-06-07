@@ -99,7 +99,7 @@ export default function AdminAppointmentsPage() {
                 <div className="flex items-center justify-between flex-wrap gap-3">
                   <div className="flex items-center gap-3 min-w-0">
                     <div className="h-10 w-10 shrink-0 rounded-full overflow-hidden ring-2 ring-brand-red/30">
-                      <img src={`https://i.pravatar.cc/100?u=${a.patientName}`} alt={a.patientName} className="h-full w-full object-cover" />
+                      <img src="/images/doctors/default.svg" alt={a.patientName} className="h-full w-full object-cover" />
                     </div>
                     <div className="min-w-0">
                       <p className="text-sm font-medium truncate">

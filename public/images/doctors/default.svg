@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#1a1a2e"/>
+  <circle cx="150" cy="120" r="50" fill="#B0B0B0" opacity="0.3"/>
+  <path d="M130 110 L150 95 L170 110 L160 135 L140 135 Z" fill="#B0B0B0" opacity="0.5"/>
+  <text x="150" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#B0B0B0">Həkim şəkli</text>
+</svg>

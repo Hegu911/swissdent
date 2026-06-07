@@ -233,7 +233,7 @@ export default function AdminSchedulesPage() {
                 <CardHeader className="pb-3">
                   <div className="flex items-center gap-3">
                     <div className="h-9 w-9 shrink-0 rounded-lg overflow-hidden ring-2 ring-brand-red/30">
-                      <img src={doc.photo || `https://i.pravatar.cc/300?u=${doc.id}`} alt={doc.name} className="h-full w-full object-cover" />
+                      <img src={doc.photo || '/images/doctors/default.svg'} alt={doc.name} className="h-full w-full object-cover" />
                     </div>
                     <CardTitle className="text-sm">{doc.name}</CardTitle>
                   </div>

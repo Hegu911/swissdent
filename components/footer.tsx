@@ -102,7 +102,7 @@ export function Footer() {
 
             <div className="mt-6 pt-6 border-t border-white/5">
               <p className="text-xs text-white/20 font-light">
-                Premium Stomatologiya • İsveçrə Standartları • Since 2016
+                Premium Stomatologiya • SWISSDENT Standartları • Since 2016
               </p>
             </div>
           </div>

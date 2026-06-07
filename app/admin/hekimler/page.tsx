@@ -45,7 +45,7 @@ const emptyForm: DoctorForm = {
   order: 1,
 };
 
-const fallbackImg = (id: string) => `https://i.pravatar.cc/300?u=${id}`;
+const fallbackImg = () => '/images/doctors/default.svg';
 
 export default function AdminDoctorsPage() {
   const { doctors, addDoctor, updateDoctor, deleteDoctor } = useClinic();
@@ -193,7 +193,7 @@ export default function AdminDoctorsPage() {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="h-11 w-11 shrink-0 rounded-xl overflow-hidden ring-2 ring-brand-red/30">
-                    <img src={doc.photo || fallbackImg(doc.id)} alt={doc.name} className="h-full w-full object-cover" />
+                    <img src={doc.photo || fallbackImg()} alt={doc.name} className="h-full w-full object-cover" />
                   </div>
                   <div>
                     <div className="flex items-center gap-2">

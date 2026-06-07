@@ -95,4 +95,5 @@ export interface Testimonial {
   text: string;
   rating: number;
   avatar: string;
+  phone?: string;
 }

@@ -3,8 +3,8 @@ import type { Doctor, Schedule, Appointment, ServiceItem, BlogPost, ClinicInfo, 
 export const clinicInfo: ClinicInfo = {
   name: 'SWISSDENT',
   nameFull: 'SWISSDENT by AQS',
-  slogan: 'Swiss Quality Dental Care',
-  description: 'Bakıda İsveçrə keyfiyyətində premium stomatoloji xidmət. Müasir texnologiyalar, təcrübəli mütəxəssislər və fərdi yanaşma ilə sağlam və gözəl təbəssüm.',
+  slogan: 'SWISSDENT Stomatoloji Klinika — Premium Stomatoloji Xidmət',
+  description: 'SWISSDENT Stomatoloji Klinika — Bakıda premium stomatoloji xidmət. Müasir texnologiyalar, təcrübəli mütəxəssislər və fərdi yanaşma ilə sağlam və gözəl təbəssüm.',
   address: 'Bakı şəhəri, Yasamal rayonu, A.M. Şərifzadə küçəsi 92',
   phone: '+994124323200',
   phoneDisplay: '012 432 32 00',
@@ -15,12 +15,12 @@ export const clinicInfo: ClinicInfo = {
   website: 'www.aqsgroup.az',
   workingHours: 'B.e - Şən: 09:00 - 20:00',
   instagram: 'https://instagram.com/swissdent.az',
-  about: 'SWISSDENT by AQS — Bakıda İsveçrə standartlarında premium stomatoloji mərkəz. Ən son texnologiyalar və fərdi yanaşma ilə yüksək keyfiyyətli stomatoloji xidmət göstəririk. Təcrübəli mütəxəssislərimiz hər bir xəstəyə qayğı ilə yanaşır, ağrısız və rahat müalicə təmin edir.',
+  about: 'SWISSDENT by AQS — Bakıda premium stomatoloji mərkəz. Ən son texnologiyalar və fərdi yanaşma ilə yüksək keyfiyyətli stomatoloji xidmət göstəririk. Təcrübəli mütəxəssislərimiz hər bir xəstəyə qayğı ilə yanaşır, ağrısız və rahat müalicə təmin edir.',
   stats: [
     { label: 'Xoşbəxt xəstə', value: '5000+' },
     { label: 'İllik təcrübə', value: '10+' },
     { label: 'Müasir avadanlıq', value: '100%' },
-    { label: 'İsveçrə standartları', value: 'ISO' },
+    { label: 'Standartlar', value: 'Premium' },
   ],
 };
 
@@ -34,11 +34,11 @@ export const initialServices: ServiceItem[] = [
 ];
 
 export const initialDoctors: Doctor[] = [
-  { id: 'd1', name: 'Dr. Elvin Məmmədov', title: 'Baş həkim, Cərrah-implantoloq', specialty: 'Cərrahi implantologiya', bio: '12 ildən artıq təcrübəyə malik baş həkim. Almaniyada və İsveçrədə ixtisaslaşma keçmiş, 1000-dən çox implant əməliyyatı həyata keçirmişdir.', education: ['Azərbaycan Tibb Universiteti', 'Berlin Charité — İmplantologiya', 'Zürix Universiteti — Cərrahi ixtisaslaşma'], experience: 12, photo: '', isActive: true, order: 1 },
-  { id: 'd2', name: 'Dr. Aytən Həsənova', title: 'Ortodontist', specialty: 'Ortodontiya', bio: 'Braket sistemləri və şəffaf plaşkalarla diş düzəltmə üzrə mütəxəssis. Hər yaş qrupundan xəstələrlə işləyir.', education: ['Azərbaycan Tibb Universiteti', 'İstanbul Universiteti — Ortodontiya'], experience: 8, photo: '', isActive: true, order: 2 },
-  { id: 'd3', name: 'Dr. Rəşad Əliyev', title: 'Endodontist', specialty: 'Kanal müalicəsi', bio: 'Mürəkkəb endodontik müalicələr və mikroskop altında kanal müalicəsi üzrə mütəxəssis.', education: ['Azərbaycan Tibb Universiteti', 'Vienna Dental School — Endodontiya'], experience: 7, photo: '', isActive: true, order: 3 },
-  { id: 'd4', name: 'Dr. Lalə Quliyeva', title: 'Periodontoloq', specialty: 'Estetik stomatologiya', bio: 'Diş əti xəstəliklərinin müalicəsi və estetik stomatologiya üzrə mütəxəssis.', education: ['Azərbaycan Tibb Universiteti', 'Harvard School of Dental Medicine'], experience: 9, photo: '', isActive: true, order: 4 },
-  { id: 'd5', name: 'Dr. Tural Rəhimov', title: 'Pedodontist', specialty: 'Uşaq stomatologiyası', bio: 'Uşaqlarla işləməkdə ixtisaslaşmış, qorxmadan müalicə üçün xüsusi yanaşma.', education: ['Azərbaycan Tibb Universiteti', 'Ankara Universiteti — Pedodontiya'], experience: 6, photo: '', isActive: true, order: 5 },
+  { id: 'd1', name: 'Dr. Elvin Məmmədov', title: 'Baş həkim, Cərrah-implantoloq', specialty: 'Cərrahi implantologiya', bio: '12 ildən artıq təcrübəyə malik baş həkim. Almaniyada və İsveçrədə ixtisaslaşma keçmiş, 1000-dən çox implant əməliyyatı həyata keçirmişdir.', education: ['Azərbaycan Tibb Universiteti', 'Berlin Charité — İmplantologiya', 'Zürix Universiteti — Cərrahi ixtisaslaşma'], experience: 12, photo: '/images/doctors/elvin.svg', isActive: true, order: 1 },
+  { id: 'd2', name: 'Dr. Aytən Həsənova', title: 'Ortodontist', specialty: 'Ortodontiya', bio: 'Braket sistemləri və şəffaf plaşkalarla diş düzəltmə üzrə mütəxəssis. Hər yaş qrupundan xəstələrlə işləyir.', education: ['Azərbaycan Tibb Universiteti', 'İstanbul Universiteti — Ortodontiya'], experience: 8, photo: '/images/doctors/ayten.svg', isActive: true, order: 2 },
+  { id: 'd3', name: 'Dr. Rəşad Əliyev', title: 'Endodontist', specialty: 'Kanal müalicəsi', bio: 'Mürəkkəb endodontik müalicələr və mikroskop altında kanal müalicəsi üzrə mütəxəssis.', education: ['Azərbaycan Tibb Universiteti', 'Vienna Dental School — Endodontiya'], experience: 7, photo: '/images/doctors/resad.svg', isActive: true, order: 3 },
+  { id: 'd4', name: 'Dr. Lalə Quliyeva', title: 'Periodontoloq', specialty: 'Estetik stomatologiya', bio: 'Diş əti xəstəliklərinin müalicəsi və estetik stomatologiya üzrə mütəxəssis.', education: ['Azərbaycan Tibb Universiteti', 'Harvard School of Dental Medicine'], experience: 9, photo: '/images/doctors/lale.svg', isActive: true, order: 4 },
+  { id: 'd5', name: 'Dr. Tural Rəhimov', title: 'Pedodontist', specialty: 'Uşaq stomatologiyası', bio: 'Uşaqlarla işləməkdə ixtisaslaşmış, qorxmadan müalicə üçün xüsusi yanaşma.', education: ['Azərbaycan Tibb Universiteti', 'Ankara Universiteti — Pedodontiya'], experience: 6, photo: '/images/doctors/tural.svg', isActive: true, order: 5 },
 ];
 
 export const initialSchedules: Schedule[] = [
@@ -95,8 +95,8 @@ export const initialGallery: GalleryItem[] = [
 ];
 
 export const initialTestimonials: Testimonial[] = [
-  { id: 't1', name: 'Aysel Məmmədova', text: 'SWISSDENT klinikasında implant əməliyyatı oldum. Çox peşəkar yanaşma, ağrısız prosedur və mükəmməl nəticə. Tövsiyə edirəm!', rating: 5, avatar: '' },
-  { id: 't2', name: 'Kamran Əliyev', text: 'Oğlumu müalicəyə gətirmişdim. Həkimlərin uşaqlarla işləmək bacarığı heyrətamizdir. Oğlum indi qorxmadan diş həkiminə gedir.', rating: 5, avatar: '' },
-  { id: 't3', name: 'Lalə Həsənova', text: 'Hollywood smile etdirdim. Nəticədən çox məmnunam. Təbəssümüm tam dəyişdi. Çox sağ olun!', rating: 5, avatar: '' },
-  { id: 't4', name: 'Rəşad Quliyev', text: 'Peşəkar komanda, müasir avadanlıq və rahat atmosfer. Bakının ən yaxşı klinikalarından biri.', rating: 5, avatar: '' },
+  { id: 't1', name: 'Aysel Məmmədova', text: 'SWISSDENT klinikasında implant əməliyyatı oldum. Çox peşəkar yanaşma, ağrısız prosedur və mükəmməl nəticə. Tövsiyə edirəm!', rating: 5, avatar: '', phone: '+994501234567' },
+  { id: 't2', name: 'Kamran Əliyev', text: 'Oğlumu müalicəyə gətirmişdim. Həkimlərin uşaqlarla işləmək bacarığı heyrətamizdir. Oğlum indi qorxmadan diş həkiminə gedir.', rating: 5, avatar: '', phone: '+994507654321' },
+  { id: 't3', name: 'Lalə Həsənova', text: 'Hollywood smile etdirdim. Nəticədən çox məmnunam. Təbəssümüm tam dəyişdi. Çox sağ olun!', rating: 5, avatar: '', phone: '+994555555555' },
+  { id: 't4', name: 'Rəşad Quliyev', text: 'Peşəkar komanda, müasir avadanlıq və rahat atmosfer. Bakının ən yaxşı klinikalarından biri.', rating: 5, avatar: '', phone: '+994557777777' },
 ];

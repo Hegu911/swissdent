@@ -177,7 +177,7 @@ export function BookingSection() {
                       }`}
                     >
                       <div className="h-10 w-10 shrink-0 rounded-full overflow-hidden ring-2 ring-gold-400/40">
-                        <img src={`https://i.pravatar.cc/300?u=${doc.id}`} alt={doc.name} className="h-full w-full object-cover" />
+                        <img src={doc.photo || '/images/doctors/default.svg'} alt={doc.name} className="h-full w-full object-cover" />
                       </div>
                       <span className="text-xs font-medium leading-tight">
                         {doc.name.split(' ').slice(0, 2).join(' ')}
@@ -400,7 +400,7 @@ export function BookingSection() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-3">
                     <div className="h-12 w-12 shrink-0 rounded-xl overflow-hidden ring-2 ring-gold-400/40">
-                      <img src={`https://i.pravatar.cc/300?u=${selectedDoctor.id}`} alt={selectedDoctor.name} className="h-full w-full object-cover" />
+                      <img src={selectedDoctor.photo || '/images/doctors/default.svg'} alt={selectedDoctor.name} className="h-full w-full object-cover" />
                     </div>
                       <div>
                         <p className="text-sm font-medium">{selectedDoctor.name}</p>

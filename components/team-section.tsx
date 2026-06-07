@@ -9,7 +9,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
-const fallbackImg = (id: string) => `https://i.pravatar.cc/300?u=${id}`;
+const fallbackImg = () => '/images/doctors/default.svg';
 
 export function TeamSection() {
   const { doctors } = useClinic();
@@ -52,7 +52,7 @@ export function TeamSection() {
                 <CardContent className="p-6">
                   <div className="mb-4 flex items-center gap-4">
                     <div className="h-16 w-16 shrink-0 rounded-2xl overflow-hidden ring-2 ring-brand-red/30">
-                      <img src={doctor.photo || fallbackImg(doctor.id)} alt={doctor.name} className="h-full w-full object-cover" />
+                      <img src={doctor.photo || fallbackImg()} alt={doctor.name} className="h-full w-full object-cover" />
                     </div>
                     <div className="min-w-0">
                       <h3 className="font-heading font-semibold text-white truncate">{doctor.name}</h3>

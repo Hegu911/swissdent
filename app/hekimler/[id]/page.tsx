@@ -26,7 +26,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 
-const fallbackImg = (id: string) => `https://i.pravatar.cc/300?u=${id}`;
+const fallbackImg = () => '/images/doctors/default.svg';
 
 export default function DoctorDetailPage() {
   const params = useParams();
@@ -132,7 +132,7 @@ export default function DoctorDetailPage() {
               <CardContent className="p-5 sm:p-6">
                 <div className="flex flex-col sm:flex-row gap-4 sm:items-start">
                   <div className="h-20 w-20 shrink-0 rounded-2xl overflow-hidden ring-2 ring-brand-red/40 shadow-lg mx-auto sm:mx-0">
-                    <img src={doctor.photo || fallbackImg(doctor.id)} alt={doctor.name} className="h-full w-full object-cover" />
+                    <img src={doctor.photo || fallbackImg()} alt={doctor.name} className="h-full w-full object-cover" />
                   </div>
                   <div className="text-center sm:text-left">
                     <h1 className="text-xl sm:text-2xl font-heading font-bold text-white">{doctor.name}</h1>

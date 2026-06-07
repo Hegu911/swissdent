@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#1a1a2e"/>
+  <circle cx="150" cy="110" r="50" fill="#E30613" opacity="0.9"/>
+  <text x="150" y="125" text-anchor="middle" font-family="serif" font-size="36" font-weight="bold" fill="white">AH</text>
+  <rect x="60" y="180" width="180" height="90" rx="8" fill="#E30613" opacity="0.15"/>
+  <text x="150" y="215" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#E30613">Dr. Aytən</text>
+  <text x="150" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#B0B0B0">Ortodontist</text>
+</svg>

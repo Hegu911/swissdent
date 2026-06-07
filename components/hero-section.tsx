@@ -26,17 +26,17 @@ export function HeroSection() {
           >
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-red/20 bg-brand-red/10 px-4 py-1.5 text-sm text-brand-red backdrop-blur-sm">
               <Shield className="h-4 w-4" />
-              <span>İsveçrə Keyfiyyətli Stomatologiya</span>
+              <span>SWISSDENT Stomatoloji Klinika</span>
             </div>
 
             <h1 className="mb-4 text-5xl font-heading font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
-              İsveçrə Keyfiyyətli
+              SWISSDENT
               <br />
-              <span className="text-gradient">Stomatologiya</span>
+              <span className="text-gradient">Stomatoloji Klinika</span>
             </h1>
 
             <p className="mb-8 text-lg text-white/60 sm:text-xl max-w-xl font-light">
-              Müasir Stomatologiya, Gözəl Təbəssümlər, Peşəkar Qulluq
+              Premium Stomatologiya, Gözəl Təbəssümlər, Peşəkar Qulluq
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -70,7 +70,7 @@ export function HeroSection() {
               </span>
               <span className="flex items-center gap-2">
                 <Shield className="h-4 w-4 text-brand-red" />
-                İsveçrə Standartları
+                SWISSDENT Standartları
               </span>
             </motion.div>
           </motion.div>

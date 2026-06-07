@@ -26,10 +26,29 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'SWISSDENT by AQS — Premium Stomatoloji Mərkəz',
-  description: 'Bakıda ən yaxşı premium stomatoloji klinika. İsveçrə keyfiyyətində implantologiya, estetik stomatologiya, ortodontiya.',
-  keywords: ['swissdent', 'dental clinic baku', 'premium dentistry', 'stomatoloji bakı', 'diş həkimi'],
+  metadataBase: new URL('https://swissdent.az'),
+  title: 'SWISSDENT by AQS — Bakıda Premium Stomatoloji Klinika',
+  description: 'SWISSDENT Stomatoloji Klinika — Bakıda implantologiya, ortodontiya, diş ağardılması, vineer və uşaq stomatologiyası xidmətləri. Müasir avadanlıq və təcrübəli həkimlər.',
+  keywords: ['swissdent', 'swissdent bakı', 'stomatoloji klinika bakı', 'diş həkimi bakı', 'implantologiya bakı', 'ortodontiya bakı', 'diş ağardılması', 'premium stomatologiya', 'dental clinic baku', 'diş müalicəsi', 'gülüş dizaynı'],
+  openGraph: {
+    title: 'SWISSDENT by AQS — Bakıda Premium Stomatoloji Klinika',
+    description: 'Bakıda implantologiya, ortodontiya, diş ağardılması, vineer və uşaq stomatologiyası. Müasir avadanlıq və təcrübəli həkimlər.',
+    url: 'https://swissdent.az',
+    siteName: 'SWISSDENT by AQS',
+    locale: 'az_AZ',
+    type: 'website',
+    images: [{ url: '/logo.png', width: 512, height: 512, alt: 'SWISSDENT by AQS' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SWISSDENT by AQS — Premium Stomatoloji Klinika',
+    description: 'Bakıda implantologiya, ortodontiya, diş ağardılması və estetik stomatologiya.',
+    images: ['/logo.png'],
+  },
+  robots: { index: true, follow: true },
+  alternates: { canonical: 'https://swissdent.az' },
 };
+
 
 export default function RootLayout({
   children,
@@ -39,6 +58,33 @@ export default function RootLayout({
   return (
     <html lang="az" suppressHydrationWarning>
       <body className={`${playfair.variable} ${montserrat.variable}`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Dentist',
+              name: 'SWISSDENT by AQS',
+              description: 'Bakıda premium stomatoloji klinika — implantologiya, ortodontiya, estetik stomatologiya.',
+              url: 'https://swissdent.az',
+              image: 'https://swissdent.az/logo.png',
+              logo: 'https://swissdent.az/logo.png',
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: 'Cavanşir küç.',
+                addressLocality: 'Bakı',
+                addressCountry: 'AZ',
+              },
+              telephone: '+994-XX-XXX-XX-XX',
+              priceRange: '₼₼₼',
+              openingHoursSpecification: [
+                { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '19:00' },
+                { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '10:00', closes: '16:00' },
+              ],
+              sameAs: ['https://instagram.com/swissdent.az'],
+            }),
+          }}
+        />
         <Providers>
           <div className="flex min-h-screen flex-col pb-16 md:pb-0">
             <Header />
